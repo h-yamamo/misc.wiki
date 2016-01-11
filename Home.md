@@ -9,6 +9,6 @@ Reference: [Debian openssl-devel ML](https://lists.alioth.debian.org/pipermail/p
 # Linux
 ### Improvement of sound module for Allwinner SoCs
 Support SoCs are A10, A10s, A13, R8 and A20.
-* linux-4.4(rc) : [sun4i-codec.c](https://gist.github.com/h-yamamo/72ef520058b7971ff02d)
+* linux-4.4 : [sun4i-codec.c](https://gist.github.com/h-yamamo/72ef520058b7971ff02d)
 
 For details, see comments of the link destination.
