@@ -12,3 +12,8 @@ Support SoCs are A10, A10s, A13, R8 and A20.
 * linux-4.4 : [sun4i-codec.c](https://gist.github.com/h-yamamo/72ef520058b7971ff02d)
 
 For details, see comments of the link destination.
+
+### Display block count of eMMC/SD card for linux 4.x
+Official kernel does not display accurate block count - only GB/MB size.
+This patch display block count like HDD or USB storage.
+* linux-4.4 : [mmc-blockcount.patch](https://gist.github.com/h-yamamo/ae8aad83cad2f8b6e119)
