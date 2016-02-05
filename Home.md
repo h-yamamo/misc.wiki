@@ -6,6 +6,12 @@ You can stop using weak 1024bit RSA root CAs.
 
 Reference: [Debian openssl-devel ML](https://lists.alioth.debian.org/pipermail/pkg-openssl-devel/2015-July/004537.html)
 
+### OpenSSL: support Camellia-GCM cipher suites (RFC 6367)
+* Debian 8 "jessie": [camellia-gcm.patch](https://gist.github.com/h-yamamo/bd9a09aee70b693f7c2d)
+* Ubuntu 14.04 LTS "trusty": [camellia-gcm.patch](https://gist.github.com/h-yamamo/e11645ab9698f976c0b6)
+
+These patches require the preceding openssl-chacha20poly1305 patches. See comments of the link destination.
+
 # Linux
 ### Improvement of sound module for Allwinner SoCs
 Support SoCs are A10, A10s, A13, R8 and A20.
