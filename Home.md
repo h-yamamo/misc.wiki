@@ -12,6 +12,17 @@ Reference: [Debian openssl-devel ML](https://lists.alioth.debian.org/pipermail/p
 
 These patches require the preceding openssl-chacha20poly1305 patches. See comments of the link destination.
 
+### OpenSSL: Fix downgrade hash algorithm to SHA1 via SNI
+On web server working apache2 or nginx, even though client access with TLS1.2,
+the server returns SHA1 signature algorithm in ServerKeyExchange.
+* Debian 8 "jessie": [tlsext-signhashalgs.patch](https://gist.github.com/h-yamamo/1273d8b957473567bfe8)
+* Ubuntu 14.04 LTS "trusty": [tlsext-signhashalgs.patch](https://gist.github.com/h-yamamo/b8d92f00b168e21bb661)
+
+References:
+[openssl commit: Move signing digest out of CERT.]
+(https://github.com/openssl/openssl/commit/d376e57d6826e56f4c922806e088a111c52f9e92)
+, [RFC 5246](https://tools.ietf.org/html/rfc5246#section-7.4.1.4.1)
+
 # Linux
 ### Improvement of sound module for Allwinner SoCs
 Support SoCs are A10, A10s, A13, R8 and A20.
