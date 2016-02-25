@@ -2,9 +2,12 @@
 ### OpenSSL: X509: support CA alternate chains
 You can stop using weak 1024bit RSA root CAs.
 * Debian 8 "jessie": [ca-alt-chains.patch](https://gist.github.com/h-yamamo/adf44638a1a04b8e86ea)
-* Ubuntu 14.04 LTS "trusty": [ca-alt-chains.patch](https://gist.github.com/h-yamamo/8f17f3a5a62b083bf3c8)
+* Ubuntu 14.04 LTS "trusty": [ca-alt-chains.patch](https://gist.github.com/h-yamamo/8f17f3a5a62b083bf3c8) **
 
-Reference: [Debian openssl-devel ML](https://lists.alioth.debian.org/pipermail/pkg-openssl-devel/2015-July/004537.html)
+References: [Debian openssl-devel ML 1](https://lists.alioth.debian.org/pipermail/pkg-openssl-devel/2015-July/004537.html)
+, [2](https://lists.alioth.debian.org/pipermail/pkg-openssl-devel/2016-February/004696.html)
+
+** Fixed in Ubuntu 14.04 LTS and Ubuntu 12.04 LTS, so no longer needed.
 
 ### OpenSSL: support Camellia-GCM cipher suites (RFC 6367)
 * Debian 8 "jessie": [camellia-gcm.patch](https://gist.github.com/h-yamamo/bd9a09aee70b693f7c2d)
@@ -22,6 +25,7 @@ References:
 [openssl commit: Move signing digest out of CERT.]
 (https://github.com/openssl/openssl/commit/d376e57d6826e56f4c922806e088a111c52f9e92)
 , [RFC 5246](https://tools.ietf.org/html/rfc5246#section-7.4.1.4.1)
+, [SLOTH (CVE-2015-7575)](https://www.mitls.org/pages/attacks/SLOTH)
 
 # Linux
 ### Improvement of sound module for Allwinner SoCs
