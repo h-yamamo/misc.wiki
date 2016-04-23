@@ -12,6 +12,7 @@ References: [Debian openssl-devel ML 1](https://lists.alioth.debian.org/pipermai
 ### OpenSSL: support Camellia-GCM cipher suites (RFC 6367)
 * Debian 8 "jessie": [camellia-gcm.patch](https://gist.github.com/h-yamamo/bd9a09aee70b693f7c2d)
 * Ubuntu 14.04 LTS "trusty": [camellia-gcm.patch](https://gist.github.com/h-yamamo/e11645ab9698f976c0b6)
+* Ubuntu 16.04 LTS "xenial": [camellia-gcm.patch](https://gist.github.com/h-yamamo/7a9d34b7152883711b4cefb6dd43f916)
 
 These patches require the preceding openssl-chacha20poly1305 patches. See comments of the link destination.
 
