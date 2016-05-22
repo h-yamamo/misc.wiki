@@ -1,16 +1,19 @@
 # Debian/Ubuntu
 ### OpenSSL: X509: support CA alternate chains
 You can stop using weak 1024bit RSA root CAs.
-* Debian 8 "jessie": [ca-alt-chains.patch](https://gist.github.com/h-yamamo/adf44638a1a04b8e86ea)
+* Debian 8 "jessie": [ca-alt-chains.patch](https://gist.github.com/h-yamamo/adf44638a1a04b8e86ea) ***
 * Ubuntu 14.04 LTS "trusty": [ca-alt-chains.patch](https://gist.github.com/h-yamamo/8f17f3a5a62b083bf3c8) **
 
 References: [Debian openssl-devel ML 1](https://lists.alioth.debian.org/pipermail/pkg-openssl-devel/2015-July/004537.html)
 , [2](https://lists.alioth.debian.org/pipermail/pkg-openssl-devel/2016-February/004696.html)
 
+*** Fixed with openssl 1.0.1t-1+deb8u2, so no longer needed.
+
 ** Fixed in Ubuntu 14.04 LTS and Ubuntu 12.04 LTS, so no longer needed.
 
 ### OpenSSL: support Camellia-GCM cipher suites (RFC 6367)
 * Debian 8 "jessie": [camellia-gcm.patch](https://gist.github.com/h-yamamo/bd9a09aee70b693f7c2d)
+(for openssl 1.0.1k), [camellia-gcm.patch](https://gist.github.com/h-yamamo/c852914a95556e784ced1d56c7b8cb2c) (for openssl 1.0.1t)
 * Ubuntu 14.04 LTS "trusty": [camellia-gcm.patch](https://gist.github.com/h-yamamo/e11645ab9698f976c0b6)
 * Ubuntu 16.04 LTS "xenial": [camellia-gcm.patch](https://gist.github.com/h-yamamo/7a9d34b7152883711b4cefb6dd43f916)
 
