@@ -22,7 +22,7 @@ These patches require the preceding openssl-chacha20poly1305 patches. See commen
 ### OpenSSL: Fix downgrade hash algorithm to SHA1 via SNI
 On web server working apache2 or nginx, even though client access with TLS1.2,
 the server returns SHA1 signature algorithm in ServerKeyExchange.
-* Debian 8 "jessie": [tlsext-signhashalgs.patch](https://gist.github.com/h-yamamo/1273d8b957473567bfe8)
+* Debian 8 "jessie": [tlsext-signhashalgs.patch](https://gist.github.com/h-yamamo/1273d8b957473567bfe8) (for openssl 1.0.1k)
 * Ubuntu 14.04 LTS "trusty": [tlsext-signhashalgs.patch](https://gist.github.com/h-yamamo/b8d92f00b168e21bb661) **
 
 References:
