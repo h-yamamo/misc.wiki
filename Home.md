@@ -33,6 +33,15 @@ References:
 
 ** Fixed in Ubuntu 14.04 LTS and Ubuntu 12.04 LTS, so no longer needed.
 
+### OpenSSL: support equal preference cipher suites group
+* Ubuntu 16.04 LTS "xenial": [equal-preference-group.patch](https://gist.github.com/h-yamamo/62c1fc1783b74d820b1c225e7acda258)
+
+This patch requires the preceding openssl-chacha20poly1305 patch. See comments of the link destination.
+This patch is also available for Debian jessie-backports.
+
+References:
+[BoringSSL: Equal preference cipher groups](https://boringssl.googlesource.com/boringssl/+/858a88daf27975f67d9f63e18f95645be2886bfb), https://github.com/openssl/openssl/issues/541
+
 # Linux
 ### Improvement of sound module for Allwinner SoCs
 Support SoCs are A10, A10s, A13, R8 and A20.
