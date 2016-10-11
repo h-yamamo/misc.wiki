@@ -42,6 +42,9 @@ This patch is also available for Debian jessie-backports.
 References:
 [BoringSSL: Equal preference cipher groups](https://boringssl.googlesource.com/boringssl/+/858a88daf27975f67d9f63e18f95645be2886bfb), https://github.com/openssl/openssl/issues/541
 
+### OpenSSL: support EVP_AEAD APIs
+* Debian "experimental": [for openssl 1.1.0b package](https://gist.github.com/h-yamamo/eb84154b24ba798b474a219027908cfc)
+
 ### OpenVPN: support TLS_ECDHE_* cipher suites
 * Ubuntu 16.04 LTS "xenial": [ecdh.patch](https://gist.github.com/h-yamamo/b732d808bec8f4f912d4abe7713a9a0d)
 
