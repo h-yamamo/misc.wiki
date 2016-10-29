@@ -13,12 +13,15 @@ References: [Debian openssl-devel ML 1](https://lists.alioth.debian.org/pipermai
 
 ### OpenSSL: support Camellia-GCM cipher suites (RFC 6367)
 * Debian 8 "jessie": [camellia-gcm.patch](https://gist.github.com/h-yamamo/bd9a09aee70b693f7c2d)
-(for openssl 1.0.1k), [camellia-gcm.patch](https://gist.github.com/h-yamamo/c852914a95556e784ced1d56c7b8cb2c) (for openssl 1.0.1t), [camellia-gcm.patch](https://gist.github.com/h-yamamo/27241d8d96966317adce6b83e6a3bdfd) (for openssl 1.0.2h)
+(for openssl 1.0.1k), [camellia-gcm.patch](https://gist.github.com/h-yamamo/c852914a95556e784ced1d56c7b8cb2c) (for openssl 1.0.1t), [camellia-gcm.patch](https://gist.github.com/h-yamamo/27241d8d96966317adce6b83e6a3bdfd) (for openssl 1.0.2j)
 * Debian "experimental": [for openssl 1.1.0b package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
 * Ubuntu 14.04 LTS "trusty": [camellia-gcm.patch](https://gist.github.com/h-yamamo/e11645ab9698f976c0b6)
 * Ubuntu 16.04 LTS "xenial": [camellia-gcm.patch](https://gist.github.com/h-yamamo/7a9d34b7152883711b4cefb6dd43f916)
 
 These patches require the preceding openssl-chacha20poly1305 patches. See comments of the link destination.
+
+In order to easily build, packing patches (chacha20-poly1305, camellia-gcm, equal-preference-group):
+[debian patches pack](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1)
 
 ### OpenSSL: Fix downgrade hash algorithm to SHA1 via SNI
 On web server working apache2 or nginx, even though client access with TLS1.2,
