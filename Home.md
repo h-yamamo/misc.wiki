@@ -14,7 +14,7 @@ References: [Debian openssl-devel ML 1](https://lists.alioth.debian.org/pipermai
 ### OpenSSL: support Camellia-GCM cipher suites (RFC 6367)
 * Debian 8 "jessie": [camellia-gcm.patch](https://gist.github.com/h-yamamo/bd9a09aee70b693f7c2d)
 (for openssl 1.0.1k), [camellia-gcm.patch](https://gist.github.com/h-yamamo/c852914a95556e784ced1d56c7b8cb2c) (for openssl 1.0.1t), [camellia-gcm.patch](https://gist.github.com/h-yamamo/27241d8d96966317adce6b83e6a3bdfd) (for openssl 1.0.2j)
-* Debian "sid": [for openssl 1.1.0b package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
+* Debian "sid": [for openssl 1.1.0c package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
 * Ubuntu 14.04 LTS "trusty": [camellia-gcm.patch](https://gist.github.com/h-yamamo/e11645ab9698f976c0b6)
 * Ubuntu 16.04 LTS "xenial": [camellia-gcm.patch](https://gist.github.com/h-yamamo/7a9d34b7152883711b4cefb6dd43f916)
 
@@ -26,7 +26,7 @@ In order to easily build, packing patches (chacha20-poly1305, camellia-gcm, equa
 ### OpenSSL: Fix downgrade hash algorithm to SHA1 via SNI
 On web server working apache2 or nginx, even though client access with TLS1.2,
 the server returns SHA1 signature algorithm in ServerKeyExchange.
-* Debian 8 "jessie": [tlsext-signhashalgs.patch](https://gist.github.com/h-yamamo/1273d8b957473567bfe8) (for openssl 1.0.1k)
+* Debian 8 "jessie": [tlsext-signhashalgs.patch](https://gist.github.com/h-yamamo/1273d8b957473567bfe8) (for openssl 1.0.1k) ***
 * Ubuntu 14.04 LTS "trusty": [tlsext-signhashalgs.patch](https://gist.github.com/h-yamamo/b8d92f00b168e21bb661) **
 
 References:
@@ -34,6 +34,8 @@ References:
 (https://github.com/openssl/openssl/commit/d376e57d6826e56f4c922806e088a111c52f9e92)
 , [RFC 5246](https://tools.ietf.org/html/rfc5246#section-7.4.1.4.1)
 , [SLOTH (CVE-2015-7575)](https://www.mitls.org/pages/attacks/SLOTH)
+
+*** Fixed with openssl 1.0.1t-1+deb8u2, so no longer needed.
 
 ** Fixed in Ubuntu 14.04 LTS and Ubuntu 12.04 LTS, so no longer needed.
 
@@ -47,7 +49,7 @@ References:
 [BoringSSL: Equal preference cipher groups](https://boringssl.googlesource.com/boringssl/+/858a88daf27975f67d9f63e18f95645be2886bfb), https://github.com/openssl/openssl/issues/541
 
 ### OpenSSL: support EVP_AEAD APIs
-* Debian "sid": [for openssl 1.1.0b package](https://gist.github.com/h-yamamo/eb84154b24ba798b474a219027908cfc)
+* Debian "sid": [for openssl 1.1.0c package](https://gist.github.com/h-yamamo/eb84154b24ba798b474a219027908cfc)
 
 ### OpenVPN: support TLS_ECDHE_* cipher suites
 * Ubuntu 16.04 LTS "xenial": [ecdh.patch](https://gist.github.com/h-yamamo/b732d808bec8f4f912d4abe7713a9a0d)
