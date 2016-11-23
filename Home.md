@@ -51,6 +51,10 @@ References:
 ### OpenSSL: support EVP_AEAD APIs
 * Debian "sid": [for openssl 1.1.0c package](https://gist.github.com/h-yamamo/eb84154b24ba798b474a219027908cfc)
 
+### OpenSSL: support X25519
+* Ubuntu 16.04 LTS "xenial" and Debian 8 "jessie-backports":
+[for openssl 1.0.2 package](https://gist.github.com/h-yamamo/753465ebba4f82fef17d5b41d31cc387)
+
 ### OpenVPN: support TLS_ECDHE_* cipher suites
 * Ubuntu 16.04 LTS "xenial": [ecdh.patch](https://gist.github.com/h-yamamo/b732d808bec8f4f912d4abe7713a9a0d)
 
