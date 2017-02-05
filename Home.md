@@ -14,7 +14,7 @@ References: [Debian openssl-devel ML 1](https://lists.alioth.debian.org/pipermai
 ### OpenSSL: support Camellia-GCM cipher suites (RFC 6367)
 * Debian 8 "jessie": [camellia-gcm.patch](https://gist.github.com/h-yamamo/bd9a09aee70b693f7c2d)
 (for openssl 1.0.1k), [camellia-gcm.patch](https://gist.github.com/h-yamamo/c852914a95556e784ced1d56c7b8cb2c) (for openssl 1.0.1t), [camellia-gcm.patch](https://gist.github.com/h-yamamo/27241d8d96966317adce6b83e6a3bdfd) (for openssl 1.0.2j)
-* Debian "sid": [for openssl 1.1.0c package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
+* Debian 9 "stretch": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
 * Ubuntu 14.04 LTS "trusty": [camellia-gcm.patch](https://gist.github.com/h-yamamo/e11645ab9698f976c0b6)
 * Ubuntu 16.04 LTS "xenial": [camellia-gcm.patch](https://gist.github.com/h-yamamo/7a9d34b7152883711b4cefb6dd43f916)
 
@@ -49,7 +49,7 @@ References:
 [BoringSSL: Equal preference cipher groups](https://boringssl.googlesource.com/boringssl/+/858a88daf27975f67d9f63e18f95645be2886bfb), https://github.com/openssl/openssl/issues/541
 
 ### OpenSSL: support EVP_AEAD APIs
-* Debian "sid": [for openssl 1.1.0c package](https://gist.github.com/h-yamamo/eb84154b24ba798b474a219027908cfc)
+* Debian 9 "stretch": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/eb84154b24ba798b474a219027908cfc)
 
 ### OpenSSL: support X25519
 * Ubuntu 16.04 LTS "xenial" and Debian 8 "jessie-backports":
