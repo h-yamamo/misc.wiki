@@ -1,5 +1,5 @@
 # Debian/Ubuntu
-### OpenSSL: X509: support CA alternate chains
+### OpenSSL: X509: support CA alternate chains _(obsolete)_
 You can stop using weak 1024bit RSA root CAs.
 * Debian 8 "jessie": [ca-alt-chains.patch](https://gist.github.com/h-yamamo/adf44638a1a04b8e86ea) ***
 * Ubuntu 14.04 LTS "trusty": [ca-alt-chains.patch](https://gist.github.com/h-yamamo/8f17f3a5a62b083bf3c8) **
@@ -21,10 +21,10 @@ References: [Debian openssl-devel ML 1](https://lists.alioth.debian.org/pipermai
 
 These patches require the preceding openssl-chacha20poly1305 patches. See comments of the link destination.
 
-In order to easily build, packing patches (chacha20-poly1305, camellia-gcm, equal-preference-group):
+In order to easily build, packing patches (chacha20-poly1305, camellia-gcm, curve25519, equal-preference-group):
 [debian patches pack](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1)
 
-### OpenSSL: Fix downgrade hash algorithm to SHA1 via SNI
+### OpenSSL: Fix downgrade hash algorithm to SHA1 via SNI _(obsolete)_
 On web server working apache2 or nginx, even though client access with TLS1.2,
 the server returns SHA1 signature algorithm in ServerKeyExchange.
 * Debian 8 "jessie": [tlsext-signhashalgs.patch](https://gist.github.com/h-yamamo/1273d8b957473567bfe8) (for openssl 1.0.1k) ***
