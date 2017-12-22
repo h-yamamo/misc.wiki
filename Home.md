@@ -1,4 +1,8 @@
 # Debian/Ubuntu
+### rsh-redone: Support encryption with X25519 and ChaCha20-Poly1305
+Easier cryptographic communication than ssh.
+* Debian 9 "stretch" and Ubuntu 16.04 LTS "xenial": [how to build](https://gist.github.com/h-yamamo/e4abe8d81f996960b77fcf5a966742b0)
+
 ### OpenSSL: X509: support CA alternate chains _(obsolete)_
 You can stop using weak 1024bit RSA root CAs.
 * Debian 8 "jessie": [ca-alt-chains.patch](https://gist.github.com/h-yamamo/adf44638a1a04b8e86ea) ***
