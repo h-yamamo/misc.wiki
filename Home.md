@@ -1,7 +1,7 @@
 # Debian/Ubuntu
 ### rsh-redone: Support encryption with X25519 and ChaCha20-Poly1305
 Easier cryptographic communication than ssh.
-* Debian 9 "stretch" and Ubuntu 16.04 LTS "xenial": [how to build](https://gist.github.com/h-yamamo/e4abe8d81f996960b77fcf5a966742b0)
+* Debian 9 "stretch", Ubuntu 16.04 LTS "xenial" and Ubuntu 18.04 LTS "bionic": [how to build](https://gist.github.com/h-yamamo/e4abe8d81f996960b77fcf5a966742b0)
 
 ### OpenSSL: X509: support CA alternate chains _(obsolete)_
 You can stop using weak 1024bit RSA root CAs.
@@ -18,18 +18,19 @@ References: [Debian openssl-devel ML 1](https://lists.alioth.debian.org/pipermai
 ### OpenSSL: support Camellia-GCM cipher suites (RFC 6367)
 * Debian 8 "jessie": [camellia-gcm.patch](https://gist.github.com/h-yamamo/bd9a09aee70b693f7c2d)
 (for openssl 1.0.1k), [camellia-gcm.patch](https://gist.github.com/h-yamamo/c852914a95556e784ced1d56c7b8cb2c) (for openssl 1.0.1t), [camellia-gcm.patch](https://gist.github.com/h-yamamo/27241d8d96966317adce6b83e6a3bdfd) (for openssl 1.0.2j)
-* Debian 9 "stretch": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
-, [for openssl1.0 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1)
-/ [(included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
 * Ubuntu 14.04 LTS "trusty": [camellia-gcm.patch](https://gist.github.com/h-yamamo/e11645ab9698f976c0b6)
 * Ubuntu 16.04 LTS "xenial": [camellia-gcm.patch](https://gist.github.com/h-yamamo/7a9d34b7152883711b4cefb6dd43f916)
-* Ubuntu 18.04 LTS "bionic": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
-, [for openssl1.0 package (included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
 
 These patches require the preceding openssl-chacha20poly1305 patches. See comments of the link destination.
 
-In order to easily build, packing patches (chacha20-poly1305, camellia-gcm, curve25519, equal-preference-group):
-[debian patches pack](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1)
+In order to easily build, packing of patches (chacha20-poly1305, camellia-gcm, curve25519, curve448, equal-preference-group) are provided.
+* Debian 8 "jessie": [for openssl 1.0.2 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1)
+* Debian 9 "stretch": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
+, [for openssl1.0 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1)
+/ [(included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
+* Ubuntu 16.04 LTS "xenial": [for openssl 1.0.2 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1) / [(included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
+* Ubuntu 18.04 LTS "bionic": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
+, [for openssl1.0 package (included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
 
 ### OpenSSL: Fix downgrade hash algorithm to SHA1 via SNI _(obsolete)_
 On web server working apache2 or nginx, even though client access with TLS1.2,
@@ -56,13 +57,15 @@ This patch is also available for Debian jessie-backports.
 References:
 [BoringSSL: Equal preference cipher groups](https://boringssl.googlesource.com/boringssl/+/858a88daf27975f67d9f63e18f95645be2886bfb), https://github.com/openssl/openssl/issues/541
 
-### OpenSSL: support EVP_AEAD APIs
+### OpenSSL: support EVP_AEAD API
 * Debian 9 "stretch": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/eb84154b24ba798b474a219027908cfc)
 
 ### OpenSSL: support X25519
 * Ubuntu 16.04 LTS "xenial" and Debian 8 "jessie-backports":
 [for openssl 1.0.2 package](https://gist.github.com/h-yamamo/753465ebba4f82fef17d5b41d31cc387)
 * Debian 9 "stretch": [for openssl1.0 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1)
+/ [(included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
+* Ubuntu 18.04 LTS "bionic": [for openssl1.0 package (included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
 
 ### OpenVPN: support TLS_ECDHE_* cipher suites
 * Ubuntu 16.04 LTS "xenial": [ecdh.patch](https://gist.github.com/h-yamamo/b732d808bec8f4f912d4abe7713a9a0d)
