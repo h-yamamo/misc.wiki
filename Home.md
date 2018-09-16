@@ -17,17 +17,18 @@ References: [Debian openssl-devel ML 1](https://lists.alioth.debian.org/pipermai
 
 ### OpenSSL: support Camellia-GCM cipher suites (RFC 6367)
 * Debian 8 "jessie": [camellia-gcm.patch](https://gist.github.com/h-yamamo/bd9a09aee70b693f7c2d)
-(for openssl 1.0.1k), [camellia-gcm.patch](https://gist.github.com/h-yamamo/c852914a95556e784ced1d56c7b8cb2c) (for openssl 1.0.1t), [camellia-gcm.patch](https://gist.github.com/h-yamamo/27241d8d96966317adce6b83e6a3bdfd) (for openssl 1.0.2j)
-* Ubuntu 14.04 LTS "trusty": [camellia-gcm.patch](https://gist.github.com/h-yamamo/e11645ab9698f976c0b6)
-* Ubuntu 16.04 LTS "xenial": [camellia-gcm.patch](https://gist.github.com/h-yamamo/7a9d34b7152883711b4cefb6dd43f916)
+(for openssl 1.0.1k), [camellia-gcm.patch](https://gist.github.com/h-yamamo/c852914a95556e784ced1d56c7b8cb2c) (for openssl 1.0.1t), [camellia-gcm.patch](https://gist.github.com/h-yamamo/27241d8d96966317adce6b83e6a3bdfd) (for openssl 1.0.2j) _(not maintained)_
+* Ubuntu 14.04 LTS "trusty": [camellia-gcm.patch](https://gist.github.com/h-yamamo/e11645ab9698f976c0b6) _(not maintained)_
+* Ubuntu 16.04 LTS "xenial": [camellia-gcm.patch](https://gist.github.com/h-yamamo/7a9d34b7152883711b4cefb6dd43f916) _(not maintained)_
 
 These patches require the preceding openssl-chacha20poly1305 patches. See comments of the link destination.
 
-In order to easily build, packing of patches (chacha20-poly1305, camellia-gcm, curve25519, curve448, equal-preference-group) are provided.
+In order to easily build, packing of patches (chacha20-poly1305, camellia-gcm, curve25519, curve448, equal-preference-group, EVP_AEAD API) are provided.
 * Debian 8 "jessie": [for openssl 1.0.2 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1)
 * Debian 9 "stretch": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
 , [for openssl1.0 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1)
 / [(included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
+* Debian 10 "buster": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
 * Ubuntu 16.04 LTS "xenial": [for openssl 1.0.2 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1) / [(included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
 * Ubuntu 18.04 LTS "bionic": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
 , [for openssl1.0 package (included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
