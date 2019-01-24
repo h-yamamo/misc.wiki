@@ -1,4 +1,7 @@
 # Debian/Ubuntu
+### GnuTLS: support TLS 1.3 Camellia-GCM cipher suites (private)
+* Debian 10 "buster": [how to patch and build gnutls28 package](https://gist.github.com/h-yamamo/c087742f8ee0a39096a0bfb62a4a5abe)
+
 ### rsh-redone: Support encryption with X25519 and ChaCha20-Poly1305
 Easier cryptographic communication than ssh.
 * Debian 9 "stretch", Ubuntu 16.04 LTS "xenial" and Ubuntu 18.04 LTS "bionic": [how to build](https://gist.github.com/h-yamamo/e4abe8d81f996960b77fcf5a966742b0)
@@ -40,8 +43,7 @@ the server returns SHA1 signature algorithm in ServerKeyExchange.
 * Ubuntu 14.04 LTS "trusty": [tlsext-signhashalgs.patch](https://gist.github.com/h-yamamo/b8d92f00b168e21bb661) **
 
 References:
-[openssl commit: Move signing digest out of CERT.]
-(https://github.com/openssl/openssl/commit/d376e57d6826e56f4c922806e088a111c52f9e92)
+[openssl commit: Move signing digest out of CERT.](https://github.com/openssl/openssl/commit/d376e57d6826e56f4c922806e088a111c52f9e92)
 , [RFC 5246](https://tools.ietf.org/html/rfc5246#section-7.4.1.4.1)
 , [SLOTH (CVE-2015-7575)](https://www.mitls.org/pages/attacks/SLOTH)
 
