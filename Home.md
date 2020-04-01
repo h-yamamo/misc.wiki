@@ -28,13 +28,17 @@ These patches require the preceding openssl-chacha20poly1305 patches. See commen
 
 In order to easily build, packing of patches (chacha20-poly1305, camellia-gcm, curve25519, curve448, equal-preference-group, EVP_AEAD API) are provided.
 * Debian 8 "jessie": [for openssl 1.0.2 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1)
-* Debian 9 "stretch": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
-, [for openssl1.0 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1)
+* Debian 9 "stretch": [for openssl1.0 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1)
 / [(included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
-* Debian 10 "buster": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
 * Ubuntu 16.04 LTS "xenial": [for openssl 1.0.2 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1) / [(included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
-* Ubuntu 18.04 LTS "bionic": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
-, [for openssl1.0 package (included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
+* Ubuntu 18.04 LTS "bionic": [for openssl1.0 package (included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
+
+The following gist for OpenSSL 1.1.x include camellia-gcm, EVP_AEAD API and curve25519, curve448 bare functions.
+And TLS 1.3 camellia-gcm ciphersuites are supported for private use in OpenSSL 1.1.1.
+* Debian 9 "stretch": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
+* Debian 10 "buster": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-10-buster)
+* Ubuntu 18.04 LTS "bionic": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-1804-lts-bionic)
+* Ubuntu 20.04 LTS "focal": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2004-lts-focal)
 
 ### OpenSSL: Fix downgrade hash algorithm to SHA1 via SNI _(obsolete)_
 On web server working apache2 or nginx, even though client access with TLS1.2,
