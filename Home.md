@@ -1,6 +1,9 @@
 # Debian/Ubuntu
 ### GnuTLS: support TLS 1.3 Camellia-GCM cipher suites (private)
-* Debian 10 "buster": [how to patch and build gnutls28 package](https://gist.github.com/h-yamamo/c087742f8ee0a39096a0bfb62a4a5abe)
+* Debian 10 "buster"
+* Ubuntu 20.04 LTS "focal"
+
+[How to patch and build gnutls28 package](https://gist.github.com/h-yamamo/c087742f8ee0a39096a0bfb62a4a5abe)
 
 ### rsh-redone: Support encryption with X25519 and ChaCha20-Poly1305
 Easier cryptographic communication than ssh.
