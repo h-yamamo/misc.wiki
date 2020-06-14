@@ -1,4 +1,9 @@
 # Debian/Ubuntu
+### json-c: Improve performance and robustness include CVE-2020-12762
+* Debian 10 "buster", Debian 11 "bullseye", Ubuntu 16.04 LTS "xenial", Ubuntu 18.04 LTS "bionic" and Ubuntu 20.04 LTS "focal"
+
+[How to patch and build json-c package](https://gist.github.com/h-yamamo/61161ea78f3bb7761e508ca531c7ffff)
+
 ### GnuTLS: support TLS 1.3 Camellia-GCM cipher suites (private)
 * Debian 10 "buster"
 * Ubuntu 20.04 LTS "focal"
