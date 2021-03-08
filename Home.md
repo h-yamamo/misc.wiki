@@ -1,12 +1,16 @@
 # Debian/Ubuntu
+### GRUB Legacy: Support over 2 TiB disk and GPT
+* Debian 11 "bullseye"
+
+[How to patch and build grub package](https://gist.github.com/h-yamamo/3556e57415541235f9c7c37a90642079)
+
 ### json-c: Improve performance and robustness include CVE-2020-12762
 * Debian 10 "buster", Debian 11 "bullseye", Ubuntu 16.04 LTS "xenial", Ubuntu 18.04 LTS "bionic" and Ubuntu 20.04 LTS "focal"
 
 [How to patch and build json-c package](https://gist.github.com/h-yamamo/61161ea78f3bb7761e508ca531c7ffff)
 
 ### GnuTLS: support TLS 1.3 Camellia-GCM cipher suites (private)
-* Debian 10 "buster"
-* Ubuntu 20.04 LTS "focal"
+* Debian 10 "buster", Debian 11 "bullseye", Ubuntu 20.04 LTS "focal"
 
 [How to patch and build gnutls28 package](https://gist.github.com/h-yamamo/c087742f8ee0a39096a0bfb62a4a5abe)
 
@@ -45,6 +49,7 @@ The following gist for OpenSSL 1.1.x include camellia-gcm, EVP_AEAD API and curv
 And TLS 1.3 camellia-gcm ciphersuites are supported for private use in OpenSSL 1.1.1.
 * Debian 9 "stretch": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
 * Debian 10 "buster": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-10-buster)
+* Debian 11 "bullseye": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-11-bullseye)
 * Ubuntu 18.04 LTS "bionic": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-1804-lts-bionic)
 * Ubuntu 20.04 LTS "focal": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2004-lts-focal)
 
