@@ -1,6 +1,6 @@
 # Debian/Ubuntu
 ### GRUB Legacy: Support over 2 TiB disk and GPT
-* Debian 11 "bullseye"
+* Debian 12 "bookworm"
 
 [How to patch and build grub package](https://gist.github.com/h-yamamo/3556e57415541235f9c7c37a90642079)
 
@@ -16,7 +16,7 @@
 
 ### rsh-redone: Support encryption with X25519 and ChaCha20-Poly1305
 Easier cryptographic communication than ssh.
-* Debian 9 "stretch", Ubuntu 16.04 LTS "xenial" and Ubuntu 18.04 LTS "bionic": [how to build](https://gist.github.com/h-yamamo/e4abe8d81f996960b77fcf5a966742b0)
+* Debian 9 "stretch" and later, Ubuntu 16.04 LTS "xenial", Ubuntu 18.04 LTS "bionic" and later: [how to build](https://gist.github.com/h-yamamo/e4abe8d81f996960b77fcf5a966742b0)
 
 ### OpenSSL: X509: support CA alternate chains _(obsolete)_
 You can stop using weak 1024bit RSA root CAs.
@@ -46,12 +46,13 @@ In order to easily build, packing of patches (chacha20-poly1305, camellia-gcm, c
 * Ubuntu 18.04 LTS "bionic": [for openssl1.0 package (included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
 
 The following gist for OpenSSL 1.1.x include camellia-gcm, EVP_AEAD API and curve25519, curve448 bare functions.
-And TLS 1.3 camellia-gcm ciphersuites are supported for private use in OpenSSL 1.1.1.
+And TLS 1.3 camellia-gcm ciphersuites are supported for private use in OpenSSL 1.1.1 and later version.
 * Debian 9 "stretch": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23)
 * Debian 10 "buster": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-10-buster)
 * Debian 11 "bullseye": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-11-bullseye)
 * Ubuntu 18.04 LTS "bionic": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-1804-lts-bionic)
 * Ubuntu 20.04 LTS "focal": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2004-lts-focal)
+* Ubuntu 22.04 LTS "jammy": [for openssl 3.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2204-lts-jammy)
 
 ### OpenSSL: Fix downgrade hash algorithm to SHA1 via SNI _(obsolete)_
 On web server working apache2 or nginx, even though client access with TLS1.2,
