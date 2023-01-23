@@ -50,7 +50,7 @@ And TLS 1.3 camellia-gcm ciphersuites are supported for private use in OpenSSL 1
 * Debian 9 "stretch": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23) _(not maintained)_
 * Debian 10 "buster": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-10-buster)
 * Debian 11 "bullseye": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-11-bullseye)
-* Debian 12 "bookworm": [for openssl 3.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-12-bookwormsid)
+* Debian 12 "bookworm": [for openssl 3.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-12-bookworm)
 * Ubuntu 18.04 LTS "bionic": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-1804-lts-bionic)
 * Ubuntu 20.04 LTS "focal": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2004-lts-focal)
 * Ubuntu 22.04 LTS "jammy": [for openssl 3.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2204-lts-jammy)
