@@ -1,6 +1,6 @@
 # Debian/Ubuntu
 ### GRUB Legacy: Support over 2 TiB disk and GPT
-* Debian 12 "bookworm"
+* Debian 13 "trixie"
 
 [How to patch and build grub package](https://gist.github.com/h-yamamo/3556e57415541235f9c7c37a90642079)
 
@@ -43,7 +43,7 @@ In order to easily build, packing of patches (chacha20-poly1305, camellia-gcm, c
 * Debian 9 "stretch": [for openssl1.0 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1)
 / [(included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202) _(not maintained)_
 * Ubuntu 16.04 LTS "xenial": [for openssl 1.0.2 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1) / [(included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202) _(not maintained)_
-* Ubuntu 18.04 LTS "bionic": [for openssl1.0 package (included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
+* Ubuntu 18.04 LTS "bionic": [for openssl1.0 package (included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202) _(not maintained)_
 
 The following gist for OpenSSL 1.1.x include camellia-gcm, EVP_AEAD API and curve25519, curve448 bare functions.
 And TLS 1.3 camellia-gcm ciphersuites are supported for private use in OpenSSL 1.1.1 and later version.
@@ -51,7 +51,7 @@ And TLS 1.3 camellia-gcm ciphersuites are supported for private use in OpenSSL 1
 * Debian 10 "buster": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-10-buster)
 * Debian 11 "bullseye": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-11-bullseye)
 * Debian 12 "bookworm": [for openssl 3.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-12-bookworm)
-* Ubuntu 18.04 LTS "bionic": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-1804-lts-bionic)
+* Ubuntu 18.04 LTS "bionic": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-1804-lts-bionic) _(not maintained)_
 * Ubuntu 20.04 LTS "focal": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2004-lts-focal)
 * Ubuntu 22.04 LTS "jammy": [for openssl 3.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2204-lts-jammy)
 
@@ -87,7 +87,7 @@ References:
 [for openssl 1.0.2 package](https://gist.github.com/h-yamamo/753465ebba4f82fef17d5b41d31cc387) _(not maintained)_
 * Debian 9 "stretch": [for openssl1.0 package](https://gist.github.com/h-yamamo/474f5cb1e0d93638027785f57b4b7ea1)
 / [(included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202) _(not maintained)_
-* Ubuntu 18.04 LTS "bionic": [for openssl1.0 package (included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202)
+* Ubuntu 18.04 LTS "bionic": [for openssl1.0 package (included X448)](https://gist.github.com/h-yamamo/aea11d6cdcb0bb93a499d4846d2dd202) _(not maintained)_
 
 ### OpenVPN: support TLS_ECDHE_* cipher suites _(obsolete)_
 * Ubuntu 16.04 LTS "xenial": [ecdh.patch](https://gist.github.com/h-yamamo/b732d808bec8f4f912d4abe7713a9a0d)
