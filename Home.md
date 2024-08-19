@@ -5,18 +5,18 @@
 [How to patch and build grub package](https://gist.github.com/h-yamamo/3556e57415541235f9c7c37a90642079)
 
 ### json-c: Improve performance and robustness include CVE-2020-12762
-* Debian 9 "stretch" - Debian 12 "bookworm" and Ubuntu 16.04 LTS "xenial" - Ubuntu 22.04 LTS "jammy"
+* Debian 9 "stretch" - Debian 12 "bookworm" and Ubuntu 16.04 LTS "xenial" - Ubuntu 24.04 LTS "noble"
 
 [How to patch and build json-c package](https://gist.github.com/h-yamamo/61161ea78f3bb7761e508ca531c7ffff)
 
 ### GnuTLS: support TLS 1.3 Camellia-GCM cipher suites (private)
-* Debian 10 "buster" - Debian 12 "bookworm" and Ubuntu 20.04 LTS "focal" - Ubuntu 22.04 LTS "jammy"
+* Debian 10 "buster" - Debian 12 "bookworm" and Ubuntu 20.04 LTS "focal" - Ubuntu 24.04 LTS "noble"
 
 [How to patch and build gnutls28 package](https://gist.github.com/h-yamamo/c087742f8ee0a39096a0bfb62a4a5abe)
 
 ### rsh-redone: Support encryption with X25519 and ChaCha20-Poly1305
 Easier cryptographic communication than ssh.
-* Debian 9 "stretch" - Debian 12 "bookworm" and Ubuntu 16.04 LTS "xenial" - Ubuntu 22.04 LTS "jammy" : [how to build](https://gist.github.com/h-yamamo/e4abe8d81f996960b77fcf5a966742b0)
+* Debian 9 "stretch" - Debian 12 "bookworm" and Ubuntu 16.04 LTS "xenial" - Ubuntu 24.04 LTS "noble" : [how to build](https://gist.github.com/h-yamamo/e4abe8d81f996960b77fcf5a966742b0)
 
 ### OpenSSL: X509: support CA alternate chains _(obsolete)_
 You can stop using weak 1024bit RSA root CAs.
@@ -54,6 +54,7 @@ And TLS 1.3 camellia-gcm ciphersuites are supported for private use in OpenSSL 1
 * Ubuntu 18.04 LTS "bionic": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-1804-lts-bionic) _(not maintained)_
 * Ubuntu 20.04 LTS "focal": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2004-lts-focal)
 * Ubuntu 22.04 LTS "jammy": [for openssl 3.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2204-lts-jammy)
+* Ubuntu 24.04 LTS "noble": [for openssl 3.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2404-lts-noble)
 
 ### OpenSSL: Fix downgrade hash algorithm to SHA1 via SNI _(obsolete)_
 On web server working apache2 or nginx, even though client access with TLS1.2,
