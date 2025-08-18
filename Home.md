@@ -1,16 +1,16 @@
 # Debian/Ubuntu
 ### GRUB Legacy: Support over 2 TiB disk and GPT
-* Debian 13 "trixie"
+* Debian 13 "trixie" _(not followed the latest updates yet)_
 
 [How to patch and build grub package](https://gist.github.com/h-yamamo/3556e57415541235f9c7c37a90642079)
 
 ### json-c: Improve performance and robustness include CVE-2020-12762
-* Debian 9 "stretch" - Debian 12 "bookworm" and Ubuntu 16.04 LTS "xenial" - Ubuntu 24.04 LTS "noble"
+* Debian 9 "stretch" - Debian 13 "trixie" and Ubuntu 16.04 LTS "xenial" - Ubuntu 24.04 LTS "noble"
 
 [How to patch and build json-c package](https://gist.github.com/h-yamamo/61161ea78f3bb7761e508ca531c7ffff)
 
 ### GnuTLS: support TLS 1.3 Camellia-GCM cipher suites (private)
-* Debian 10 "buster" - Debian 12 "bookworm" and Ubuntu 20.04 LTS "focal" - Ubuntu 24.04 LTS "noble"
+* Debian 10 "buster" - Debian 13 "trixie" and Ubuntu 20.04 LTS "focal" - Ubuntu 24.04 LTS "noble"
 
 [How to patch and build gnutls28 package](https://gist.github.com/h-yamamo/c087742f8ee0a39096a0bfb62a4a5abe)
 
@@ -48,11 +48,12 @@ In order to easily build, packing of patches (chacha20-poly1305, camellia-gcm, c
 The following gist for OpenSSL 1.1.x include camellia-gcm, EVP_AEAD API and curve25519, curve448 bare functions.
 And TLS 1.3 camellia-gcm ciphersuites are supported for private use in OpenSSL 1.1.1 and later version.
 * Debian 9 "stretch": [for openssl 1.1.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23) _(not maintained)_
-* Debian 10 "buster": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-10-buster)
+* Debian 10 "buster": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-10-buster) _(not maintained)_
 * Debian 11 "bullseye": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-11-bullseye)
 * Debian 12 "bookworm": [for openssl 3.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-12-bookworm)
+* Debian 13 "trixie": [for openssl 3.5 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#debian-13-trixie)
 * Ubuntu 18.04 LTS "bionic": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-1804-lts-bionic) _(not maintained)_
-* Ubuntu 20.04 LTS "focal": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2004-lts-focal)
+* Ubuntu 20.04 LTS "focal": [for openssl 1.1.1 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2004-lts-focal) _(not maintained)_
 * Ubuntu 22.04 LTS "jammy": [for openssl 3.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2204-lts-jammy)
 * Ubuntu 24.04 LTS "noble": [for openssl 3.0 package](https://gist.github.com/h-yamamo/157804dc9011a33afb99a3324114ee23#ubuntu-2404-lts-noble)
 
